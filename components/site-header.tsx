@@ -8,7 +8,6 @@ import {
   ArrowRight,
   ChevronDown,
   Mail,
-  MapPin,
   Menu,
   Phone,
   X,
@@ -46,6 +45,7 @@ export function SiteHeader() {
     };
 
     window.addEventListener("keydown", closeOnEscape);
+
     return () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener("keydown", closeOnEscape);
@@ -61,31 +61,19 @@ export function SiteHeader() {
       <header className={styles.header}>
         <div className={styles.utilityBar}>
           <Container>
-            <div className={styles.utilityInner}>
+            <div
+              className={styles.utilityInner}
+              style={{ justifyContent: "center" }}
+            >
               <div className={styles.utilityContact}>
-                <span>
-                  <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
-                  Hyderabad, India
-                </span>
                 <a href="mailto:info@vikvartech.com">
                   <Mail className="h-3.5 w-3.5" aria-hidden="true" />
                   info@vikvartech.com
                 </a>
+
                 <a href="tel:+16094234288">
                   <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                   +1 (609) 423-4288
-                </a>
-              </div>
-
-              <div className={styles.utilityGlobal}>
-                <span>We serve clients worldwide</span>
-                <a
-                  href="https://www.linkedin.com/company/vik-tech-solutions/"
-                  aria-label="Vikvar Technologies on LinkedIn"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className={styles.linkedinBadge} aria-hidden="true">in</span>
                 </a>
               </div>
             </div>
@@ -174,7 +162,9 @@ export function SiteHeader() {
               className={styles.mobileButton}
               aria-expanded={mobileOpen}
               aria-controls={mobileMenuId}
-              aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+              aria-label={
+                mobileOpen ? "Close navigation menu" : "Open navigation menu"
+              }
               onClick={() => setMobileOpen((current) => !current)}
             >
               {mobileOpen ? (
@@ -190,7 +180,10 @@ export function SiteHeader() {
           <div id={mobileMenuId} className={styles.mobilePanel}>
             <Container>
               <div className={styles.mobileInner}>
-                <nav className={styles.mobileNav} aria-label="Mobile navigation">
+                <nav
+                  className={styles.mobileNav}
+                  aria-label="Mobile navigation"
+                >
                   {primaryNavigation.map((item) => {
                     const active = isCurrentPath(pathname, item.href);
                     const expanded = expandedMobileItem === item.href;
@@ -213,11 +206,13 @@ export function SiteHeader() {
                               type="button"
                               className={styles.mobileToggle}
                               aria-expanded={expanded}
-                              aria-label={`${expanded ? "Collapse" : "Expand"} ${
-                                item.label
-                              } links`}
+                              aria-label={`${
+                                expanded ? "Collapse" : "Expand"
+                              } ${item.label} links`}
                               onClick={() =>
-                                setExpandedMobileItem(expanded ? null : item.href)
+                                setExpandedMobileItem(
+                                  expanded ? null : item.href,
+                                )
                               }
                             >
                               <ChevronDown
