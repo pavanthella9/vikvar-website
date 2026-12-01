@@ -41,7 +41,7 @@ const services = [
   {
     title: "IT Recruiting & Staffing",
     description:
-      "We connect skilled technology professionals with organisations and help build teams aligned to real delivery needs.",
+      "We connect skilled technology professionals with organizations and help build teams aligned to real delivery needs.",
     href: "/services/it-recruiting",
     icon: UsersRound,
   },
@@ -62,7 +62,7 @@ const services = [
   {
     title: "Application Development",
     description:
-      "Custom applications and modernisation services focused on performance, scalability and maintainability.",
+      "Custom applications and modernization services focused on performance, scalability and maintainability.",
     href: "/services/application-development",
     icon: Code2,
   },
@@ -84,25 +84,23 @@ export default function HomePage() {
         <Container>
           <div className="reference-hero-grid">
             <div className="reference-hero-copy">
-              <p className="reference-eyebrow">Technology Talent & Delivery</p>
+              <p className="reference-eyebrow">IT Staffing & Technology Solutions</p>
               <h1>
-                Innovate. Build.
+                Build stronger IT teams.
                 <br />
-                Transform.
+                Deliver better technology.
               </h1>
               <p>
-                We help organisations accelerate growth with IT recruiting,
-                staffing, consulting and digital solutions that drive practical
-                business outcomes.
+                We help U.S. businesses and staffing partners find specialized IT talent, scale engineering teams, and deliver cloud and digital solutions.
               </p>
 
               <div className="reference-hero-actions">
-                <Link href="/services" className="reference-primary-button">
-                  Our Services
+                <Link href="/contact" className="reference-primary-button">
+                  Hire IT Talent
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
-                <Link href="/contact" className="reference-outline-button">
-                  Let&apos;s Talk
+                <Link href="/careers" className="reference-outline-button">
+                  Explore Careers
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </div>
@@ -132,7 +130,7 @@ export default function HomePage() {
             </div>
             <p>
               From building high-performing teams to delivering scalable digital
-              solutions, we partner with organisations through every stage of
+              solutions, we partner with organizations through every stage of
               growth and transformation.
             </p>
           </div>
@@ -180,7 +178,7 @@ export default function HomePage() {
 
       <CTASection
         eyebrow="Start a Conversation"
-        title="Tell us what your organisation needs to accomplish"
+        title="Tell us what your organization needs to accomplish"
         description="Share your recruiting, staffing, consulting, application, offshore, cloud or DevOps requirement with Vikvar Technologies."
         primaryLabel="Contact our team"
         primaryHref="/contact"

@@ -28,17 +28,6 @@ export const metadata: Metadata = {
   description:
     "Vikvar Technologies provides IT recruiting, staff augmentation, technology consulting, application development, offshore development, cloud, and DevOps services.",
   applicationName: "Vikvar Technologies",
-  keywords: [
-    "IT recruiting",
-    "IT staffing",
-    "staff augmentation",
-    "technology consulting",
-    "application development",
-    "offshore development",
-    "cloud consulting",
-    "DevOps services",
-    "technology talent",
-  ],
   authors: [{ name: "Vikvar Technologies", url: siteUrl }],
   creator: "Vikvar Technologies",
   publisher: "Vikvar Technologies",
@@ -52,7 +41,7 @@ export const metadata: Metadata = {
       "Build stronger technology teams through IT recruiting, staff augmentation, consulting, engineering, and offshore delivery services.",
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Vikvar Technologies | IT Recruiting & Staff Augmentation",
     description:
       "IT recruiting, staff augmentation, consulting, engineering, offshore delivery, cloud, and DevOps services.",
@@ -145,7 +134,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html lang="en-US" data-scroll-behavior="smooth">
       <body className={inter.variable}>
         <SkipToContent />
         <SiteHeader />

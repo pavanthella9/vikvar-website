@@ -37,9 +37,7 @@ export function HomeMediaShowcase() {
             <h2>People, engineering, and delivery working together</h2>
           </div>
           <p>
-            Carefully selected professional photography gives each capability a
-            more human and credible visual identity without turning the site
-            into a generic stock-photo template.
+            We bring together talent sourcing, technical expertise, and delivery practices to support your business priorities.
           </p>
         </div>
 
@@ -65,12 +63,6 @@ export function HomeMediaShowcase() {
             </Link>
           ))}
         </div>
-
-        <p className="media-license-note">
-          Photography is sourced from Unsplash under its free-use licence.
-          Individual source details are documented in
-          <code> MEDIA-LICENSES.md</code>.
-        </p>
       </Container>
     </section>
   );

@@ -28,9 +28,9 @@ const signals = [
   },
   {
     icon: ShieldCheck,
-    title: "Responsible positioning",
+    title: "Delivery accountability",
     description:
-      "No invented customer names, performance figures, partnerships, or certifications.",
+      "Defined responsibilities, regular feedback, and clear delivery expectations.",
   },
 ];
 
@@ -40,12 +40,10 @@ export function TrustSignals() {
       <Container>
         <div className="production-trust-layout">
           <div>
-            <p className="production-eyebrow">Why Organisations Engage Vikvar</p>
-            <h2>Credibility built through execution, not exaggerated claims</h2>
+            <p className="production-eyebrow">Why Organizations Engage Vikvar</p>
+            <h2>A practical approach to talent and technology delivery</h2>
             <p>
-              The website presents Vikvar’s real capability areas and engagement
-              approach while leaving customer names, metrics, certifications,
-              and testimonials to be added only after verification and approval.
+              We start with your requirements, align technical skills and delivery expectations, and maintain clear communication throughout the engagement.
             </p>
 
             <ul>
