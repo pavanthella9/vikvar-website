@@ -4,7 +4,7 @@ import { Container } from "@/components/ui/Container";
 
 const items = [
   [UsersRound, "Talent & Teams", "Scaling a technology delivery team", "A representative scenario covering recruiting, screening, coordination and phased onboarding.", "/case-studies/technology-team-expansion"],
-  [Code2, "Application Engineering", "Modernising a business application", "A representative scenario focused on maintainability, integration readiness and predictable releases.", "/case-studies/application-modernization"],
+  [Code2, "Application Engineering", "Modernizing a business application", "A representative scenario focused on maintainability, integration readiness and predictable releases.", "/case-studies/application-modernization"],
   [CloudCog, "Cloud & DevOps", "Establishing a cloud delivery foundation", "A representative scenario covering infrastructure automation, CI/CD and operational consistency.", "/case-studies/cloud-delivery-foundation"],
 ] as const;
 
@@ -17,7 +17,7 @@ export function HomeCaseHighlights() {
             <p className="home-section-eyebrow">Representative Scenarios</p>
             <h2>See how common technology challenges can be structured</h2>
           </div>
-          <p>These examples explain Vikvar&apos;s approach without publishing unapproved client names or performance figures.</p>
+          <p>Explore illustrative approaches to common business and technology challenges.</p>
         </div>
 
         <div className="home-case-grid">

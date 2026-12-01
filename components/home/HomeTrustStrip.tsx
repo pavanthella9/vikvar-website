@@ -2,11 +2,11 @@ import { BadgeCheck, Globe2, Layers3, MessagesSquare, ShieldCheck } from "lucide
 import { Container } from "@/components/ui/Container";
 
 const items = [
-  [BadgeCheck, "Technology-focused", "Specialised capability across talent, consulting and delivery."],
+  [BadgeCheck, "Technology-focused", "Specialized capability across talent, consulting and delivery."],
   [MessagesSquare, "Transparent", "Clear communication, ownership and progress visibility."],
   [Layers3, "Flexible", "Multiple engagement models aligned to changing priorities."],
   [Globe2, "Global", "Cross-border support for clients, teams and delivery."],
-  [ShieldCheck, "Responsible", "No unsupported claims, partnerships or customer metrics."],
+  [ShieldCheck, "Responsible", "Clear expectations and accountable delivery."],
 ] as const;
 
 export function HomeTrustStrip() {

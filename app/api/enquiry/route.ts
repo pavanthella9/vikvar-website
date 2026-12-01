@@ -1,0 +1,8 @@
+import {NextRequest,NextResponse} from "next/server";
+export async function POST(req:NextRequest){
+ const key=process.env.RESEND_API_KEY,from=process.env.ENQUIRY_FROM_EMAIL;
+ if(!key||!from)return NextResponse.json({error:"Email not configured"},{status:503});
+ const origin=req.headers.get("origin");if(origin&&origin!==req.nextUrl.origin&&origin!=="https://vikvartech.com"&&origin!=="https://www.vikvartech.com")return NextResponse.json({error:"Origin rejected"},{status:403});
+ try{const raw=await req.text();if(raw.length>12000)return NextResponse.json({error:"Too large"},{status:413});const d=JSON.parse(raw);if(!d||typeof d!=="object"||d.website||typeof d.name!=="string"||d.name.trim().length<2||typeof d.email!=="string"||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)||typeof d.service!=="string"||typeof d.message!=="string"||d.message.trim().length<20||d.message.length>4000)return NextResponse.json({error:"Invalid fields"},{status:400});
+ const fields=["name","company","email","phone","country","timeline","service","message"];const body=fields.map(k=>k+": "+String(d[k]??"").slice(0,k==="message"?4000:200)).join("\n");const r=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:"Bearer "+key,"Content-Type":"application/json"},body:JSON.stringify({from,to:["info@vikvartech.com"],subject:"Vikvar website inquiry",text:body,reply_to:d.email})});return NextResponse.json({accepted:r.ok},{status:r.ok?200:502});}catch{return NextResponse.json({error:"Unable to process"},{status:400});}
+}

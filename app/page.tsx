@@ -29,6 +29,7 @@ import "./production-ui.css";
 import "./homepage-finishing.css";
 import "./premium-polish.css";
 import "./enterprise-polish.css";
+import "./growth.css";
 
 export const metadata: Metadata = {
   title: "IT Recruiting, Staffing & Digital Solutions",
@@ -77,7 +78,7 @@ const services = [
 
 export default function HomePage() {
   return (
-    <main id="main-content" className="reference-home">
+    <main className="reference-home">
       <section className="reference-hero">
         <div className="reference-hero-overlay" aria-hidden="true" />
 
@@ -166,6 +167,7 @@ export default function HomePage() {
         </Container>
       </section></Reveal>
 
+      <section className="growth-process"><Container><p className="reference-blue-label">Our recruitment process</p><h2>From requirement to onboarding</h2><div className="growth-steps">{["Understand your hiring needs","Source and screen technical talent","Coordinate interviews and feedback","Support offer and onboarding"].map((step,i)=><article key={step}><span>0{i+1}</span><h3>{step}</h3></article>)}</div><Link href="/contact" className="reference-primary-button">Discuss your hiring needs <ArrowRight size={16} /></Link></Container></section>
       <Reveal delay={60}><HomeMediaShowcase /></Reveal>
       <Reveal delay={80}><DeliveryModels /></Reveal>
       <Reveal delay={100}><TrustSignals /></Reveal>

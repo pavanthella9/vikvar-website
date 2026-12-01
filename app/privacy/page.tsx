@@ -275,14 +275,7 @@ export default function PrivacyPage() {
                 </a>
               </div>
 
-              <div className="mt-5 rounded-2xl border border-amber-200 bg-amber-50 p-6">
-                <p className="text-sm font-bold text-amber-950">Important note</p>
-                <p className="mt-3 text-sm leading-6 text-amber-900/80">
-                  This page provides general website privacy information. Final legal review should
-                  be completed before production launch, especially if analytics, cookies, online
-                  forms, applicant tracking, or additional third-party services are added.
-                </p>
-              </div>
+              
             </aside>
 
             <div className="space-y-10">

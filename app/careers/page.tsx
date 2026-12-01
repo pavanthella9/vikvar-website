@@ -223,6 +223,7 @@ export default function CareersPage() {
         </Container>
       </section>
 
+      <section className="bg-white py-12"><Container><div className="rounded-2xl border border-slate-200 p-6"><h2 className="text-2xl font-bold">Current opportunities</h2><p className="mt-3 text-slate-600">No verified vacancies are published here at present. Share your profile for consideration when suitable roles become available.</p><Link href="/contact" className="mt-4 inline-block font-bold text-blue-700">Register your interest →</Link></div></Container></section>
       <section id="career-areas" className="bg-slate-50 py-20 sm:py-28">
         <Container>
           <SectionHeading
