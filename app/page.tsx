@@ -32,6 +32,8 @@ import "./enterprise-polish.css";
 import "./growth.css";
 
 export const metadata: Metadata = {
+ openGraph: { title: "IT Recruiting, Staffing & Digital Solutions | Vikvar Technologies", description: "Vikvar Technologies provides IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud and DevOps services.", url: "/", type: "website" },
+ twitter: { card: "summary_large_image", title: "IT Recruiting, Staffing & Digital Solutions | Vikvar Technologies", description: "Vikvar Technologies provides IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud and DevOps services." },
   title: "IT Recruiting, Staffing & Digital Solutions",
   description:
     "Vikvar Technologies provides IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud and DevOps services.",

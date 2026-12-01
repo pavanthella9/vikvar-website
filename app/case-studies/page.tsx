@@ -5,6 +5,8 @@ import { caseStudies } from "@/components/case-studies/data";
 import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
+ openGraph: { title: "Case Studies | Vikvar Technologies", description: "Representative recruiting, application-modernisation, and cloud-delivery engagement scenarios from Vikvar Technologies.", url: "/case-studies", type: "website" },
+ twitter: { card: "summary_large_image", title: "Case Studies | Vikvar Technologies", description: "Representative recruiting, application-modernisation, and cloud-delivery engagement scenarios from Vikvar Technologies." },
   title: "Case Studies",
   description: "Representative recruiting, application-modernisation, and cloud-delivery engagement scenarios from Vikvar Technologies.",
   alternates: { canonical: "/case-studies" },
@@ -17,7 +19,7 @@ export default function CaseStudiesPage() {
         <Container>
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-blue-300">Case Studies</p>
           <h1 className="mt-4 max-w-4xl text-4xl font-bold sm:text-5xl">Practical scenarios across talent and technology delivery</h1>
-          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">These representative scenarios show our delivery approach without publishing invented clients, quotations, or unsupported metrics.</p>
+          <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-300">Explore illustrative engagement scenarios that explain our approach to common business challenges. These are not verified client projects or measured results.</p>
         </Container>
       </section>
       <section className="py-20">

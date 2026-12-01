@@ -20,6 +20,8 @@ const schema = {
 };
 
 export const metadata: Metadata = {
+ openGraph: { title: "Frequently Asked Questions | Vikvar Technologies", description: "Answers about Vikvar Technologies services, engagement models, regions, careers, and enquiries.", url: "/faq", type: "website" },
+ twitter: { card: "summary_large_image", title: "Frequently Asked Questions | Vikvar Technologies", description: "Answers about Vikvar Technologies services, engagement models, regions, careers, and enquiries." },
   title: "Frequently Asked Questions",
   description: "Answers about Vikvar Technologies services, engagement models, regions, careers, and enquiries.",
   alternates: { canonical: "/faq" },

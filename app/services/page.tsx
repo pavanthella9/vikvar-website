@@ -1,3 +1,8 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = {
+ openGraph: { title: "Services | Vikvar Technologies", description: "Explore IT recruiting, staff augmentation, consulting, application development, offshore teams, cloud and DevOps.", url: "/services", type: "website" },
+ twitter: { card: "summary_large_image", title: "Services | Vikvar Technologies", description: "Explore IT recruiting, staff augmentation, consulting, application development, offshore teams, cloud and DevOps." },
+ alternates: { canonical: "/services" },title:"Services",description:"Explore IT recruiting, staff augmentation, consulting, application development, offshore teams, cloud and DevOps."};
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 

@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://vikvartech.com/sitemap.xml",
-    host: "https://vikvartech.com",
+    sitemap: "https://www.vikvartech.com/sitemap.xml",
+    host: "https://www.vikvartech.com",
   };
 }

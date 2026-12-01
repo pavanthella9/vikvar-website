@@ -16,7 +16,10 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "About Vikvar Technologies",
+ openGraph: { title: "About Us | Vikvar Technologies", description: "Learn about Vikvar Technologies, an IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud, and DevOps services company.", url: "/about", type: "website" },
+ twitter: { card: "summary_large_image", title: "About Us | Vikvar Technologies", description: "Learn about Vikvar Technologies, an IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud, and DevOps services company." },
+ alternates: { canonical: "/about" },
+  title: "About Us",
   description:
     "Learn about Vikvar Technologies, an IT recruiting, staff augmentation, technology consulting, application development, offshore delivery, cloud, and DevOps services company.",
 };

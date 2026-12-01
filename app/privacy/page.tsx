@@ -4,7 +4,10 @@ import { ArrowRight, Mail, ShieldCheck } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Vikvar Technologies",
+ openGraph: { title: "Privacy Policy | Vikvar Technologies", description: "Read the Vikvar Technologies privacy policy covering website enquiries, recruitment information, business communications, cookies, data security, retention, and privacy rights.", url: "/privacy", type: "website" },
+ twitter: { card: "summary_large_image", title: "Privacy Policy | Vikvar Technologies", description: "Read the Vikvar Technologies privacy policy covering website enquiries, recruitment information, business communications, cookies, data security, retention, and privacy rights." },
+ alternates: { canonical: "/privacy" },
+  title: "Privacy Policy",
   description:
     "Read the Vikvar Technologies privacy policy covering website enquiries, recruitment information, business communications, cookies, data security, retention, and privacy rights.",
 };
