@@ -54,9 +54,6 @@ export function SiteHeader() {
 
   return (
     <>
-      <a href="#main-content" className={styles.skipLink}>
-        Skip to main content
-      </a>
 
       <header className={styles.header}>
         <div className={styles.utilityBar}>

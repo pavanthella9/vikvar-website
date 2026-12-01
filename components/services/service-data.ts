@@ -40,7 +40,7 @@ export const servicePages: Record<string, ServicePageData> = {
     eyebrow: "Talent Acquisition",
     title: "IT Recruiting",
     description:
-      "Find specialised technology professionals through a structured recruiting process aligned to role requirements, business context, location, and timeline.",
+      "Find specialized technology professionals through a structured recruiting process aligned to role requirements, business context, location, and timeline.",
     heroPoints: [
       "Role and skill requirement clarification",
       "Targeted technology talent sourcing",
@@ -50,7 +50,7 @@ export const servicePages: Record<string, ServicePageData> = {
     icon: BriefcaseBusiness,
     overviewTitle: "Technology recruiting built around role quality and fit",
     overviewDescription:
-      "Vikvar supports organisations seeking technology talent across software engineering, cloud, DevOps, enterprise applications, quality engineering, cybersecurity, data, and other specialised domains. The engagement can cover a single critical hire, recurring recruitment support, or coordinated hiring for a growing technology function.",
+      "Vikvar supports organizations seeking technology talent across software engineering, cloud, DevOps, enterprise applications, quality engineering, cybersecurity, data, and other specialized domains. The engagement can cover a single critical hire, recurring recruitment support, or coordinated hiring for a growing technology function.",
     capabilities: [
       {
         title: "Requirement discovery",
@@ -105,7 +105,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Address location, relocation, remote work, market availability, and cross-border hiring considerations.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Define hiring model and role","Source and screen candidates","Coordinate interviews and offers","Support joining and follow-up"][index], description: ["Define hiring model and role. Confirm responsibilities and expected outcomes with the client.","Source and screen candidates. Confirm responsibilities and expected outcomes with the client.","Coordinate interviews and offers. Confirm responsibilities and expected outcomes with the client.","Support joining and follow-up. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "Java",
       ".NET",
@@ -129,7 +129,7 @@ export const servicePages: Record<string, ServicePageData> = {
         href: "/services/offshore-development",
       },
     ],
-    ctaTitle: "Need specialised technology talent?",
+    ctaTitle: "Need specialized technology talent?",
     ctaDescription:
       "Share the role, skills, location, hiring timeline, and engagement expectations with Vikvar Technologies.",
   },
@@ -148,7 +148,7 @@ export const servicePages: Record<string, ServicePageData> = {
     icon: UsersRound,
     overviewTitle: "Flexible access to technology capacity when priorities change",
     overviewDescription:
-      "Vikvar helps organisations address delivery gaps, specialist skill requirements, project peaks, and team expansion needs. Professionals can work within existing client processes or as part of a coordinated extended team, depending on the engagement structure.",
+      "Vikvar helps organizations address delivery gaps, specialist skill requirements, project peaks, and team expansion needs. Professionals can work within existing client processes or as part of a coordinated extended team, depending on the engagement structure.",
     capabilities: [
       {
         title: "Specialist professionals",
@@ -163,7 +163,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         title: "Project capacity support",
         description:
-          "Increase delivery capacity during critical programmes, transformation initiatives, or periods of rapid demand.",
+          "Increase delivery capacity during critical programs, transformation initiatives, or periods of rapid demand.",
       },
       {
         title: "Skill gap coverage",
@@ -203,7 +203,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Combine multiple skill areas to support connected technology initiatives.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Confirm capacity and skills","Evaluate and select specialists","Agree rates and onboard","Review delivery and continuity"][index], description: ["Confirm capacity and skills. Confirm responsibilities and expected outcomes with the client.","Evaluate and select specialists. Confirm responsibilities and expected outcomes with the client.","Agree rates and onboard. Confirm responsibilities and expected outcomes with the client.","Review delivery and continuity. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "Software Engineering",
       "Cloud",
@@ -234,17 +234,17 @@ export const servicePages: Record<string, ServicePageData> = {
     eyebrow: "Advisory & Transformation",
     title: "Technology Consulting",
     description:
-      "Turn business priorities into practical technology plans across architecture, modernisation, delivery strategy, operating models, and transformation execution.",
+      "Turn business priorities into practical technology plans across architecture, modernization, delivery strategy, operating models, and transformation execution.",
     heroPoints: [
       "Technology and delivery assessment",
-      "Architecture and modernisation planning",
+      "Architecture and modernization planning",
       "Operating model and capability improvement",
       "Practical transformation roadmaps",
     ],
     icon: Layers3,
     overviewTitle: "Practical guidance connected to execution",
     overviewDescription:
-      "Vikvar supports organisations evaluating technology direction, improving delivery performance, modernising existing environments, or planning new capabilities. Consulting engagements are shaped around decisions and outcomes rather than producing documentation without a clear path to execution.",
+      "Vikvar supports organizations evaluating technology direction, improving delivery performance, modernising existing environments, or planning new capabilities. Consulting engagements are shaped around decisions and outcomes rather than producing documentation without a clear path to execution.",
     capabilities: [
       {
         title: "Technology assessment",
@@ -259,7 +259,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         title: "Modernisation strategy",
         description:
-          "Plan application, platform, cloud, integration, and operational modernisation in manageable phases.",
+          "Plan application, platform, cloud, integration, and operational modernization in manageable phases.",
       },
       {
         title: "Delivery improvement",
@@ -299,7 +299,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Move from assessment and planning into implementation support without losing context.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Assess current environment","Define options and roadmap","Guide implementation","Review outcomes"][index], description: ["Assess current environment. Confirm responsibilities and expected outcomes with the client.","Define options and roadmap. Confirm responsibilities and expected outcomes with the client.","Guide implementation. Confirm responsibilities and expected outcomes with the client.","Review outcomes. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "Application Architecture",
       "Cloud Strategy",
@@ -337,7 +337,7 @@ export const servicePages: Record<string, ServicePageData> = {
     icon: Code2,
     overviewTitle: "Application delivery built for business use and long-term maintainability",
     overviewDescription:
-      "Vikvar supports new application development, enhancement of existing systems, platform modernisation, integration, testing, and ongoing engineering. Engagements can be delivered as focused projects, extended teams, or coordinated offshore development.",
+      "Vikvar supports new application development, enhancement of existing systems, platform modernization, integration, testing, and ongoing engineering. Engagements can be delivered as focused projects, extended teams, or coordinated offshore development.",
     capabilities: [
       {
         title: "Product and solution discovery",
@@ -360,7 +360,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Connect applications, services, data sources, and third-party platforms through reliable integration patterns.",
       },
       {
-        title: "Application modernisation",
+        title: "Application modernization",
         description:
           "Improve architecture, usability, maintainability, performance, security, and deployment practices.",
       },
@@ -392,7 +392,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Integrate cloud, DevOps, testing, security, and support considerations into application delivery.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Define user needs and scope","Design architecture and acceptance criteria","Build and test increments","Release and hand over"][index], description: ["Define user needs and scope. Confirm responsibilities and expected outcomes with the client.","Design architecture and acceptance criteria. Confirm responsibilities and expected outcomes with the client.","Build and test increments. Confirm responsibilities and expected outcomes with the client.","Release and hand over. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "Java",
       ".NET",
@@ -435,7 +435,7 @@ export const servicePages: Record<string, ServicePageData> = {
     icon: Globe2,
     overviewTitle: "Distributed delivery without losing visibility or control",
     overviewDescription:
-      "Vikvar helps organisations establish offshore development capacity for applications, platforms, testing, cloud, DevOps, support, and ongoing enhancement. The focus is not only staffing the team, but defining the working model required for effective collaboration and reliable delivery.",
+      "Vikvar helps organizations establish offshore development capacity for applications, platforms, testing, cloud, DevOps, support, and ongoing enhancement. The focus is not only staffing the team, but defining the working model required for effective collaboration and reliable delivery.",
     capabilities: [
       {
         title: "Dedicated development teams",
@@ -455,7 +455,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         title: "Application engineering",
         description:
-          "Support new development, modernisation, integration, testing, release, maintenance, and enhancement.",
+          "Support new development, modernization, integration, testing, release, maintenance, and enhancement.",
       },
       {
         title: "Cloud and DevOps support",
@@ -490,7 +490,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Create stable knowledge, repeatable processes, and an engagement model that can mature over time.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Define team structure","Select and onboard engineers","Establish delivery governance","Review capacity and knowledge transfer"][index], description: ["Define team structure. Confirm responsibilities and expected outcomes with the client.","Select and onboard engineers. Confirm responsibilities and expected outcomes with the client.","Establish delivery governance. Confirm responsibilities and expected outcomes with the client.","Review capacity and knowledge transfer. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "Application Engineering",
       "QA",
@@ -528,7 +528,7 @@ export const servicePages: Record<string, ServicePageData> = {
     icon: CloudCog,
     overviewTitle: "Cloud and delivery practices that support reliable execution",
     overviewDescription:
-      "Vikvar supports organisations improving cloud environments, infrastructure automation, deployment workflows, container platforms, observability, and operational practices. Cloud and DevOps services can support application initiatives, transformation programmes, or targeted platform improvements.",
+      "Vikvar supports organizations improving cloud environments, infrastructure automation, deployment workflows, container platforms, observability, and operational practices. Cloud and DevOps services can support application initiatives, transformation programs, or targeted platform improvements.",
     capabilities: [
       {
         title: "Cloud foundations",
@@ -583,7 +583,7 @@ export const servicePages: Record<string, ServicePageData> = {
           "Shape cloud and DevOps work around actual application and business delivery needs.",
       },
     ],
-    process: standardProcess,
+    process: standardProcess.map((step, index) => ({ ...step, title: ["Assess cloud and reliability","Design infrastructure and pipelines","Automate and validate deployments","Monitor and optimize"][index], description: ["Assess cloud and reliability. Confirm responsibilities and expected outcomes with the client.","Design infrastructure and pipelines. Confirm responsibilities and expected outcomes with the client.","Automate and validate deployments. Confirm responsibilities and expected outcomes with the client.","Monitor and optimize. Confirm responsibilities and expected outcomes with the client."][index] })),
     technologies: [
       "AWS",
       "Azure",

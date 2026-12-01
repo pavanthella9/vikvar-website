@@ -17,7 +17,7 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = "https://vikvartech.com";
+const siteUrl = "https://www.vikvartech.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

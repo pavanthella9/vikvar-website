@@ -4,7 +4,10 @@ import { ArrowRight, FileText, Mail } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 export const metadata: Metadata = {
-  title: "Terms of Use | Vikvar Technologies",
+ openGraph: { title: "Terms of Use | Vikvar Technologies", description: "Read the Vikvar Technologies website terms of use covering permitted use, business enquiries, recruitment information, intellectual property, third-party links, disclaimers, and liability.", url: "/terms", type: "website" },
+ twitter: { card: "summary_large_image", title: "Terms of Use | Vikvar Technologies", description: "Read the Vikvar Technologies website terms of use covering permitted use, business enquiries, recruitment information, intellectual property, third-party links, disclaimers, and liability." },
+ alternates: { canonical: "/terms" },
+  title: "Terms of Use",
   description:
     "Read the Vikvar Technologies website terms of use covering permitted use, business enquiries, recruitment information, intellectual property, third-party links, disclaimers, and liability.",
 };

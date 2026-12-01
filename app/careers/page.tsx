@@ -114,7 +114,7 @@ const values = [
 const faqs = [
   [
     "How can I apply for opportunities at Vikvar?",
-    "Use the contact page and select the careers or job opportunity option in your message. Include your current role, primary skills, total experience, preferred location, availability, and a link to your resume or professional profile.",
+    "Email hr@vikvartech.com with the subject Career profile. Include your current role, primary skills, total experience, preferred location, availability, and a link to your resume or professional profile.",
   ],
   [
     "Does Vikvar hire for internal roles and client assignments?",
@@ -223,7 +223,7 @@ export default function CareersPage() {
         </Container>
       </section>
 
-      <section className="bg-white py-12"><Container><div className="rounded-2xl border border-slate-200 p-6"><h2 className="text-2xl font-bold">Current opportunities</h2><p className="mt-3 text-slate-600">No verified vacancies are published here at present. Share your profile for consideration when suitable roles become available.</p><Link href="/contact" className="mt-4 inline-block font-bold text-blue-700">Register your interest →</Link></div></Container></section>
+      <section className="bg-white py-12"><Container><div className="rounded-2xl border border-slate-200 p-6"><h2 className="text-2xl font-bold">Current opportunities</h2><p className="mt-3 text-slate-600">No verified vacancies are published here at present. Share your profile for consideration when suitable roles become available.</p><Link href="mailto:hr@vikvartech.com?subject=Career%20profile" className="mt-4 inline-block font-bold text-blue-700">Register your interest →</Link></div></Container></section>
       <section id="career-areas" className="bg-slate-50 py-20 sm:py-28">
         <Container>
           <SectionHeading

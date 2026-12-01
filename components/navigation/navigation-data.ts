@@ -20,7 +20,7 @@ export const primaryNavigation: NavigationItem[] = [
       {
         label: "IT Recruiting",
         href: "/services/it-recruiting",
-        description: "Specialised technology talent acquisition.",
+        description: "Specialized technology talent acquisition.",
       },
       {
         label: "Staff Augmentation",
@@ -65,11 +65,6 @@ export const primaryNavigation: NavigationItem[] = [
         href: "/faq",
         description: "Answers about services and engagement models.",
       },
-      {
-        label: "Testimonials",
-        href: "/testimonials",
-        description: "Verified feedback and testimonial policy.",
-      },
     ],
   },
   { label: "Careers", href: "/careers" },
@@ -95,7 +90,6 @@ export const footerCompany = [
 export const footerResources = [
   { label: "Resources", href: "/resources" },
   { label: "FAQ", href: "/faq" },
-  { label: "Testimonials", href: "/testimonials" },
   { label: "Privacy Policy", href: "/privacy" },
   { label: "Terms of Use", href: "/terms" },
 ];

@@ -14,7 +14,10 @@ import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
-  title: "Industries We Serve | Vikvar Technologies",
+ openGraph: { title: "Industries We Serve | Vikvar Technologies", description: "Vikvar Technologies supports organizations across banking, healthcare, retail, manufacturing, technology, logistics, education, and professional services with IT talent and technology delivery solutions.", url: "/industries", type: "website" },
+ twitter: { card: "summary_large_image", title: "Industries We Serve | Vikvar Technologies", description: "Vikvar Technologies supports organizations across banking, healthcare, retail, manufacturing, technology, logistics, education, and professional services with IT talent and technology delivery solutions." },
+ alternates: { canonical: "/industries" },
+  title: "Industries We Serve",
   description:
     "Vikvar Technologies supports organizations across banking, healthcare, retail, manufacturing, technology, logistics, education, and professional services with IT talent and technology delivery solutions.",
 };
